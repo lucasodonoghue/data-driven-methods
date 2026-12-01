@@ -25,7 +25,7 @@ and the parameters are updated as $w \leftarrow w - \alpha\,\partial L/\partial 
 **Mean absolute error** (`LinearRegression_MAE.py`). The loss $\lvert e_i \rvert$ has gradients
 
 $$
-\frac{\partial L}{\partial w} = -\operatorname{sign}(e_i)\,x_i, \qquad \frac{\partial L}{\partial b} = -\operatorname{sign}(e_i)
+\frac{\partial L}{\partial w} = -\mathrm{sign}(e_i)\,x_i, \qquad \frac{\partial L}{\partial b} = -\mathrm{sign}(e_i)
 $$
 
 so every step has the same size whatever the size of the error. That makes MAE less sensitive to outliers but means it needs a larger learning rate ($\alpha = 0.01$).
