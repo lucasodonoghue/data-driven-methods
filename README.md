@@ -1,6 +1,6 @@
 # Data-driven methods in Python
 
-Coursework from the Data-Driven Methods module (AERO40041) of my MEng Mechanical Engineering at the University of Manchester (2025). It covers three methods:
+Coursework from the Data-Driven Methods module (AERO40041) of my MEng Mechanical Engineering degree (2025). It covers three methods:
 
 1. **Linear regression by stochastic gradient descent**, written from scratch with both mean squared error and mean absolute error loss
 2. **A neural network classifier**, written from scratch in NumPy with hand-derived backpropagation
@@ -111,6 +111,6 @@ Each script reads its data from its own folder, so run it from inside that folde
 
 ## Author
 
-Lucas O'Donoghue, MEng Mechanical Engineering, University of Manchester. [LinkedIn](https://www.linkedin.com/in/lucas-o-donoghue-18537636b/)
+Lucas O'Donoghue, MEng Mechanical Engineering. [LinkedIn](https://www.linkedin.com/in/lucas-o-donoghue-18537636b/)
 
 Released under the MIT License.
